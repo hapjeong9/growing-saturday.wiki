@@ -6,7 +6,7 @@ Welcome to the saturday9 wiki!
 
 ### Members
 - @kang.jaeyoung
-- @hapjeong9
+@hapjeong9
 - @number00
 - @teneltt
 
