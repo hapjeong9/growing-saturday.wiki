@@ -5,6 +5,7 @@ Welcome to the saturday9 wiki!
 2016년 1월 9일부터 함께 공부하는 Agile Saturday 모임의 git repository입니다.
 
 ### Members
+- @kang.jaeyoung
 - @hapjeong9
 - @number00
 - @teneltt
