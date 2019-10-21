@@ -16,4 +16,4 @@
 
 ## 언론에 비친 사례
 - [쿠팡](https://news.naver.com/main/read.nhn?mode=LSD&mid=sec&sid1=105&oid=050&aid=0000039325)
-- 
+- [쿠팡](http://www.zdnet.co.kr/view/?no=20140102093514)
