@@ -8,6 +8,7 @@ Welcome to the saturday9 wiki!
 
 - [이상폴](이상폴)
 - [합정동](합정동)
+- [조엘](조엘)
 
 ## Tips
 - wiki를 git clone 할 때 ssh를 쓰고 싶으면 ssh://git@github.com:hapjeong9/saturday9.wiki.git 을 사용한다.
