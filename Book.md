@@ -4,3 +4,4 @@
 
 - Agile Metrics in Action
 - 습관의 힘
+- 미움받을 용기
